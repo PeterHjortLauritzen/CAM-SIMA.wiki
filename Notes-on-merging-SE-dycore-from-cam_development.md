@@ -28,5 +28,5 @@ git push -u origin CAM-SIMA-dycore-update
 
 ```
 cd cime/scripts
-./create_test --output-root /scratch/cluster/pel ERP_Ln9.ne5pg3_ne5pg3_mg37.QPC6.izumi_nag.cam-outfrq9s 
+./create_test --output-root /scratch/cluster/pel ERP_Ln9.ne5pg3_ne5pg3_mg37.QPC6.izumi_nag.cam-outfrq9s_se_cslam 
 ```
