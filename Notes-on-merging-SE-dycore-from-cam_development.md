@@ -29,6 +29,11 @@ module load lang/python/3.11.5 #Izumi only
 cd cime/scripts
 ./create_test --output-root /scratch/cluster/pel SMS_D_Ln9.ne5pg3_ne5pg3_mg37.FKESSLER.izumi_gnu.cam-outfrq_se_cslam 
 ```
+Since FKESSLER did not work I used FHS94:
+```
+./create_test --output-root /scratch/cluster/pel/CAM-SIMA-FHS94 SMS_D_Ln9.ne16pg3_ne16pg3_mg17.FHS94.izumi_gnu.cam-outfrq_se_cslam
+```
+
 
 Altered ```user_nl_cam``` for more debug info:
 
@@ -41,11 +46,16 @@ I also set up a reference case with cam_development, however, it did not work wi
 ```
 ./create_test --output-root /scratch/cluster/pel/test2 SMS_D_Ln9.ne5pg3_ne5pg3_mg37.FKESSLER.izumi_gnu.cam-outfrq9s
 ```
-
 by reviewing supported test configurations:
 ```
 cime_config/testdefs/testlist_cam.xml
 ```
+
+Since FKESSLER did not work I used:
+```
+./create_test --output-root /scratch/cluster/pel/cam_development-FHS94 SMS_D_Ln9.ne16pg3_ne16pg3_mg17.FHS94.izumi_gnu.cam-outfrq9s
+```
+
 
 Altered ```user_nl_cam``` for more debug info:
 
