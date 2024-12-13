@@ -35,3 +35,14 @@ Altered ```user_nl_cam``` for more debug info:
 ```
 
 ```
+
+I also set up a reference case with cam_development, however, it did not work with ```outfrq_se_cslam``` so I used:
+
+```
+./create_test --output-root /scratch/cluster/pel/test2 SMS_D_Ln9.ne5pg3_ne5pg3_mg37.FKESSLER.izumi_gnu.cam-outfrq9s
+```
+
+by reviewing supported test configurations:
+```
+cime_config/testdefs/testlist_cam.xml
+```
