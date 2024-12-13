@@ -2,14 +2,14 @@
 
 fvm_mod.F90                 
        
-parallel_mod.F90        
-reduction_mod.F90
-comp_ctr_vol_around_gll_pts.F90  
-edgetype_mod.F90             
-fvm_overlap_mod.F90         
-hybvcoord_mod.F90    
-params_mod.F90          
-schedtype_mod.F90
+     
+
+ 
+
+         
+    
+
+
 control_mod.F90                  
 element_mod.F90              
 fvm_reconstruction_mod.F90  
@@ -51,10 +51,16 @@ viscosity_mod.F90
 
 - did line-by-line check of vertical_remap (variable name change and remove lcp_moist; no diffs with this subroutine now!)
 - note calc_tot_energy not executed and needs merging (waiting for history)
+- removed Rayleigh friction and vertical solver
+- possible bug in cam_development (molecular_dif>0)
 
 ## dyn_comp.F90 
 
 - removed lcp_moist (no line-by-line check yet)
+- removed lphys_dyn_cp (also from namelist)
+- remove Rayleigh friction code
+- added namelist for se_molecular_diff
+
 Note: also removed lcp_moist from ```namelist_definition_se_dycore.xml```
 
 ## fvm_mod.F90 
@@ -68,6 +74,11 @@ Note: also removed lcp_moist from ```namelist_definition_se_dycore.xml```
 >        call initghostbuffer(hybrid%par,ghostBufPG_s,elem,nlev*3,nhc_phys,fv_nphys,nthreads=1)
 ```
 
+## control_mod.F90
+
+- line by line the same (incl. new namelist variables declared locally here)
+- still need to rename nu_s -> nu_t
+
 ## dp_coupling.F90
 
 - lots of changes need to be merged!
@@ -78,3 +89,15 @@ Note: also removed lcp_moist from ```namelist_definition_se_dycore.xml```
 hybrid_mod.F90
 bndry_mod.F90
 edge_mod.F90 
+parallel_mod.F90
+reduction_mod.F90
+comp_ctr_vol_around_gll_pts.F90 
+edgetype_mod.F90    
+fvm_overlap_mod.F90  
+hybvcoord_mod.F90   
+schedtype_mod.F90 
+params_mod.F90 
+
+# Some stuff to be aware of
+
+molecular diffusion is not being tested in CAM-SIMA            
