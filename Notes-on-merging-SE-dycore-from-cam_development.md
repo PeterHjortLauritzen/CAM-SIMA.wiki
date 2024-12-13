@@ -46,3 +46,18 @@ by reviewing supported test configurations:
 ```
 cime_config/testdefs/testlist_cam.xml
 ```
+
+Altered ```user_nl_cam``` for more debug info:
+
+```
+mfilt=1,1,1,1,1,1
+ndens=1,1,1,1,1,1
+nhtfrq=1,1,1,1,1,1
+write_nstep0=.true.
+inithist='ENDOFRUN'
+interpolate_output  =  .true.,  .true., .true., .false., .false., .true.,  .true.,.false.,.false.,.true.
+interpolate_nlat    =     192,     192,    192,     192,     192,     192,   192 ,   192 ,   192 ,   192
+interpolate_nlon    =     288,     288,    288,     288,     288,     288,   288 ,   288 ,   288 ,   288
+se_statefreq        =  1
+se_statediag_numtrac = 99
+```
