@@ -1,4 +1,4 @@
-Commands to setup code made:
+Commands to setup code:
 
 * Create fork for CAM-SIMA:
 
@@ -20,13 +20,18 @@ git checkout --track origin/development
 git checkout -b CAM-SIMA-dycore-update
 git push -u origin CAM-SIMA-dycore-update
 
-./bin/git-fleximod update #Izumi only
+module load lang/python/3.11.5 #Izumi only
 ./bin/git-fleximod update
 ```
 * Create low resolution test
 
-
 ```
 cd cime/scripts
-./create_test --output-root /scratch/cluster/pel ERP_Ln9.ne5pg3_ne5pg3_mg37.QPC6.izumi_nag.cam-outfrq9s_se_cslam 
+./create_test --output-root /scratch/cluster/pel SMS_D_Ln9.ne5pg3_ne5pg3_mg37.FKESSLER.izumi_gnu.cam-outfrq_se_cslam 
+```
+
+Altered ```user_nl_cam``` for more debug info:
+
+```
+
 ```
