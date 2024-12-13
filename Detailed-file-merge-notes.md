@@ -1,20 +1,12 @@
+12/13: started in element_mod.F90; found a lot of unused variables (need to be removed in both code bases
+
 #  Files with science changes
 
 fvm_mod.F90                 
-       
-     
-
- 
-
-         
-    
-
-
-control_mod.F90                  
 element_mod.F90              
 fvm_reconstruction_mod.F90  
 interpolate_mod.F90  
-prim_advance_mod.F90 # did line-by-line check of vertical_remap (variable name change and remove lcp_moist)    
+prim_advance_mod.F90 
 schedule_mod.F90
 coordinate_systems_mod.F90       
 fvm_analytic_mod.F90         
@@ -77,7 +69,6 @@ Note: also removed lcp_moist from ```namelist_definition_se_dycore.xml```
 ## control_mod.F90
 
 - line by line the same (incl. new namelist variables declared locally here)
-- still need to rename nu_s -> nu_t
 
 ## dp_coupling.F90
 
