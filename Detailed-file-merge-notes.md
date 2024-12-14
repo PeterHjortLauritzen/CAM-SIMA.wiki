@@ -1,31 +1,24 @@
-12/13: started in element_mod.F90; found a lot of unused variables (need to be removed in both code bases
+12/13: se_time_mod rename not committed
 
 #  Files with science changes
 
-fvm_mod.F90                 
-element_mod.F90              
+fvm_mod.F90                             
 fvm_reconstruction_mod.F90  
-interpolate_mod.F90  
 prim_advance_mod.F90 
-schedule_mod.F90
-coordinate_systems_mod.F90       
+
+      
 fvm_analytic_mod.F90         
-gbarrier.c                  
-ll_mod.F90           
+                 
+        
 prim_advection_mod.F90  
-spacecurve_mod.F90
-cube_mod.F90                     
-fv_mapz.F90                  
-gbarrier_mod.F90            
-mass_matrix_mod.F90  
+
 prim_driver_mod.F90     
-thread_mod.F90
-derivative_mod.F90               
-fvm_consistent_se_cslam.F90  
-gbarriertype_mod.F90        
-mesh_mod.F90         
-prim_init.F90           
-time_mod.F90
+
+
+       
+        
+           
+
 dimensions_mod.F90               
 fvm_control_volume_mod.F90   
 global_norms_mod.F90        
@@ -38,6 +31,23 @@ gridgraph_mod.F90
 namelist_mod.F90     
 quadrature_mod.F90      
 viscosity_mod.F90
+
+## fvm_consistent_se_cslam.F90 
+
+Merged in
+```
+       ! Intel compiler version 2023.0.0 on derecho had significant slowdown on subroutine interface without
+       ! these pointers.  
+      fcube => fvm(ie)%c(:,:,:,:)
+      spherecentroid => fvm(ie)%spherecentroid(:,1-nhe:nc+nhe,1-nhe:nc+nhe)
+```
+
+- note for Jesse
+```
+<               !fvm(ie)%c(i,j,k,itr) = MAX(fvm(ie)%c(i,j,k,itr),qmin(itr))
+< !Remove once constituents are enabled and ucomment above line -JN:
+<               fvm(ie)%c(i,j,k,itr) = MAX(fvm(ie)%c(i,j,k,itr), 0._r8)
+```
 
 ## prim_advance_mod.F90 
 
@@ -75,6 +85,19 @@ Note: also removed lcp_moist from ```namelist_definition_se_dycore.xml```
 - lots of changes need to be merged!
 - for now just outcommented ```lcp_moist``` code
 
+## element_mod.F90
+
+- removed unused nudging and zeta/div variables (same should be done in cam_development)
+- there are many differences between cam_development due to dynamic variable allocation and indentation
+
+## interpolate_mod.F90 and schedule_mod.F90
+
+- lots of differences but I am not seeing anything problematic (check with Jesse/Courtney)
+
+## time_mod.F90
+
+Renamed se_dyn_time_mod.F90
+
 # Files with confirmed no science changes:
 
 hybrid_mod.F90
@@ -88,7 +111,19 @@ fvm_overlap_mod.F90
 hybvcoord_mod.F90   
 schedtype_mod.F90 
 params_mod.F90 
-
+coordinate_systems_mod.F90 
+gbarrier.c 
+ll_mod.F90
+spacecurve_mod.F90 [think OK but not understanding code well]
+cube_mod.F90  [think OK]  
+mesh_mod.F90 [think OK]
+fv_mapz.F90
+gbarrier_mod.F90
+mass_matrix_mod.F90
+thread_mod.F90
+derivative_mod.F90 [think OK]
+gbarriertype_mod.F90 
+prim_init.F90 [lots of change - think OK]         
 # Some stuff to be aware of
 
 molecular diffusion is not being tested in CAM-SIMA            
