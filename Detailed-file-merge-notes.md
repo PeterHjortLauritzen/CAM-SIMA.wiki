@@ -26,10 +26,9 @@ metagraph_mod.F90
 prim_state_mod.F90      
 vertremap_mod.F90
 dof_mod.F90                      
-fvm_mapping.F90              
-gridgraph_mod.F90           
+fvm_mapping.F90                         
 namelist_mod.F90     
-quadrature_mod.F90      
+      
 viscosity_mod.F90
 
 ## fvm_consistent_se_cslam.F90 
@@ -123,7 +122,10 @@ mass_matrix_mod.F90
 thread_mod.F90
 derivative_mod.F90 [think OK]
 gbarriertype_mod.F90 
-prim_init.F90 [lots of change - think OK]         
+prim_init.F90 [lots of change - think OK]
+gridgraph_mod.F90
+quadrature_mod.F90
+         
 # Some stuff to be aware of
 
 molecular diffusion is not being tested in CAM-SIMA            
