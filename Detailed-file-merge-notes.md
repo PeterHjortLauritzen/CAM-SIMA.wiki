@@ -97,6 +97,10 @@ Note: also removed lcp_moist from ```namelist_definition_se_dycore.xml```
 
 Renamed se_dyn_time_mod.F90
 
+## advect_tend_F90
+
+SCM code outcommented for now!
+
 # Files with confirmed no science changes:
 
 hybrid_mod.F90
