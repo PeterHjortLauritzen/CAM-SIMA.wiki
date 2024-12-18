@@ -2,35 +2,46 @@
 
 #  Files with science changes
 
-fvm_mod.F90                             
-fvm_reconstruction_mod.F90  
-prim_advance_mod.F90 
+  
 
-      
-fvm_analytic_mod.F90         
-                 
-        
-prim_advection_mod.F90  
-
-prim_driver_mod.F90     
+    
 
 
        
         
            
 
-dimensions_mod.F90               
-fvm_control_volume_mod.F90   
+              
+  
 global_norms_mod.F90        
-metagraph_mod.F90    
+   
 prim_state_mod.F90      
-vertremap_mod.F90
-dof_mod.F90                      
-fvm_mapping.F90                         
-namelist_mod.F90     
-      
-viscosity_mod.F90
 
+                     
+fvm_mapping.F90                         
+    
+      
+## viscosity_mod.F90
+
+- copied over entire module from cam_development
+
+## dimensions_mod.F90 
+
+- lots of differences
+
+## prim_driver_mod.F90
+
+- be aware of SCM code
+- prim_step cpoied from cam_development
+
+## prim_advection_mod.F90  
+
+- some merging but not a lot
+
+## prim_advance_mod.F90
+
+- advance_hypervis_dp copied over cam_development version (and outcommneted outfld calls)
+- note: pretty extensive merge
 ## fvm_consistent_se_cslam.F90 
 
 Merged in
@@ -105,6 +116,10 @@ SCM code outcommented for now!
 
 where is restart_dynamics.F90?
 
+## fvm_mod.F90   
+
+- merged for CSLAM only advection
+
 # Files with confirmed no science changes:
 
 hybrid_mod.F90
@@ -128,12 +143,19 @@ fv_mapz.F90
 gbarrier_mod.F90
 mass_matrix_mod.F90
 thread_mod.F90
+fvm_analytic_mod.F90  
 derivative_mod.F90 [think OK]
 gbarriertype_mod.F90 
 prim_init.F90 [lots of change - think OK]
 gridgraph_mod.F90
 quadrature_mod.F90
-         
+fvm_reconstruction_mod.F90
+fvm_control_volume_mod.F90 !looks like only allocation differences (but many of them)
+fvm_control_volume_mod.F90 !looks like only allocation differences (but many of them)
+metagraph_mod.F90  !looks like only allocation differences (but many of them)
+dof_mod.F90 !looks like only allocation differences (but many of them)
+vertremap_mod.F90
+namelist_mod.F90 
 # Some stuff to be aware of
 
 molecular diffusion is not being tested in CAM-SIMA            
