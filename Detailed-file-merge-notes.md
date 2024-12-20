@@ -13,13 +13,17 @@
 
               
   
-global_norms_mod.F90        
+        
    
 prim_state_mod.F90      
 
                      
-fvm_mapping.F90                         
-    
+fvm_mapping.F90   
+                      
+## global_norms_mod.F90
+
+- lots of changes to global_integral 
+- sognificant changes but not too complicated (keep an eye on it though) 
       
 ## viscosity_mod.F90
 
