@@ -14,12 +14,20 @@
               
   
         
-   
-prim_state_mod.F90      
+## stepon.F90
 
-                     
-fvm_mapping.F90   
-                      
+-stepon_init had nothing in it (added) 
+- very complicated merge
+- aerosol code and scm code ifdef'ed (with aerosol and scam)
+                    
+## fvm_mapping.F90   
+
+- complex merge!
+     
+## prim_state_mod.F90
+
+- some constituent stuff from Jesse: 
+                 
 ## global_norms_mod.F90
 
 - lots of changes to global_integral 
@@ -76,6 +84,10 @@ Merged in
 - removed lphys_dyn_cp (also from namelist)
 - remove Rayleigh friction code
 - added namelist for se_molecular_diff
+- frontogenesis stuff not there (check it is elsewhere)
+- ifdef'ed cam_thermo_history
+-ifdef'ed SCAM code
+- scale_dry_air_mass: where to set?
 
 Note: also removed lcp_moist from ```namelist_definition_se_dycore.xml```
 
