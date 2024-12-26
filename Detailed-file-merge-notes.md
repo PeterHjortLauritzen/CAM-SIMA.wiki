@@ -10,7 +10,10 @@
        
         
            
+## dyn_grid.F90
 
+- lots of differences (not sure if they matter_
+- scam code
               
   
         
@@ -88,6 +91,7 @@ Merged in
 - ifdef'ed cam_thermo_history
 -ifdef'ed SCAM code
 - scale_dry_air_mass: where to set?
+-very complicated code - stil many diffs
 
 Note: also removed lcp_moist from ```namelist_definition_se_dycore.xml```
 
@@ -172,6 +176,10 @@ metagraph_mod.F90  !looks like only allocation differences (but many of them)
 dof_mod.F90 !looks like only allocation differences (but many of them)
 vertremap_mod.F90
 namelist_mod.F90 
+dp_mapping.F90
+advect_tend.F90
+native_mapping.F90 
+test_fvm_mapping.F90
 # Some stuff to be aware of
 
 molecular diffusion is not being tested in CAM-SIMA            
