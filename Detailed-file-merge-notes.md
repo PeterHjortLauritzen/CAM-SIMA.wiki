@@ -4,9 +4,11 @@
 
   
 
-    
+## dp_coupling.F90    
 
-
+   !xxx this code is NOT in cam_development?
+   if (cam_runtime_opts%waccmx_option() == 'ionosphere' .or. &
+       cam_runtime_opts%waccmx_option() == 'neutral')  then
        
         
            
