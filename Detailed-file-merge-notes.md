@@ -6,7 +6,7 @@
 
 ## dp_coupling.F90    
 
-   !xxx this code is NOT in cam_development?
+   !this code is NOT in cam_development?
    if (cam_runtime_opts%waccmx_option() == 'ionosphere' .or. &
        cam_runtime_opts%waccmx_option() == 'neutral')  then
        
@@ -14,7 +14,7 @@
            
 ## dyn_grid.F90
 
-- lots of differences (not sure if they matter_
+- lots of differences (not sure if they matter)
 - scam code
               
   
@@ -23,7 +23,8 @@
 
 -stepon_init had nothing in it (added) 
 - very complicated merge
-- aerosol code and scm code ifdef'ed (with aerosol and scam)
+- aerosol code not moved over 
+- scam code ifdef'ed (with aerosol and scam)
                     
 ## fvm_mapping.F90   
 
