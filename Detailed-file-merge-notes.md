@@ -1,4 +1,8 @@
 12/13: se_time_mod rename not committed
+# namelist
+
+- I did find differences in the namelist (in terms of default or application specific values); double check with cam_development
+
 
 #  Files with science changes
 
