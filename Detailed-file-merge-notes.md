@@ -28,7 +28,7 @@
 -stepon_init had nothing in it (added) 
 - very complicated merge
 - aerosol code not moved over 
-- scam code ifdef'ed (with aerosol and scam)
+- scam code ifdef'ed 
                     
 ## fvm_mapping.F90   
 
@@ -41,7 +41,7 @@
 ## global_norms_mod.F90
 
 - lots of changes to global_integral 
-- sognificant changes but not too complicated (keep an eye on it though) 
+- significant changes but not too complicated (keep an eye on it though) 
       
 ## viscosity_mod.F90
 
@@ -53,8 +53,8 @@
 
 ## prim_driver_mod.F90
 
-- be aware of SCM code
-- prim_step cpoied from cam_development
+- be aware of scam code
+- prim_step copied from cam_development
 
 ## prim_advection_mod.F90  
 
@@ -64,6 +64,7 @@
 
 - advance_hypervis_dp copied over cam_development version (and outcommneted outfld calls)
 - note: pretty extensive merge
+
 ## fvm_consistent_se_cslam.F90 
 
 Merged in
@@ -97,7 +98,6 @@ Merged in
 - frontogenesis stuff not there (check it is elsewhere)
 - ifdef'ed cam_thermo_history
 -ifdef'ed SCAM code
-- scale_dry_air_mass: where to set?
 -very complicated code - stil many diffs
 
 Note: also removed lcp_moist from ```namelist_definition_se_dycore.xml```
@@ -119,8 +119,8 @@ Note: also removed lcp_moist from ```namelist_definition_se_dycore.xml```
 
 ## dp_coupling.F90
 
-- lots of changes need to be merged!
-- for now just outcommented ```lcp_moist``` code
+- lots of changes merged!
+
 
 ## element_mod.F90
 
@@ -137,7 +137,7 @@ Renamed se_dyn_time_mod.F90
 
 ## advect_tend_F90
 
-SCM code outcommented for now!
+scam code outcommented for now!
 
 ##
 
